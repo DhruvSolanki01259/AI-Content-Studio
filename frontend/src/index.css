@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #FFF7ED;
+  --card: #FFFFFF;
+  --primary: #FB923C;
+  --secondary: #FDBA74;
+  --text-primary: #1C1917;
+  --text-secondary: #78716C;
+  --border: #FED7AA;
+}
+
+.dark {
+  --bg: #1C1917;
+  --card: #292524;
+  --primary: #FB923C;
+  --secondary: #FDBA74;
+  --text-primary: #FAFAF9;
+  --text-secondary: #A8A29E;
+  --border: #44403C;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text-primary);
+  font-family: Inter, sans-serif;
+}
